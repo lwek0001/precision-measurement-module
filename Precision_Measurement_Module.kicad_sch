@@ -4484,7 +4484,7 @@
 		)
 		(uuid "06cbaa4e-8727-4b92-9dd3-fa856acfbf8a")
 	)
-	(text_box "If the device is measuring current use an external USB isolator"
+	(text_box "If the device is actively measuring, use an external USB isolator"
 		(exclude_from_sim no)
 		(at 155.956 54.61 0)
 		(size 20.828 10.414)
@@ -4609,7 +4609,7 @@
 		)
 		(uuid "662a381d-8821-4bb4-99e9-bf86804da57c")
 	)
-	(text_box "AUTOMOTIVE 12V BATTERY PROTECTION"
+	(text_box "BATTERY PROTECTION"
 		(exclude_from_sim no)
 		(at 13.462 18.288 0)
 		(size 89.916 41.656)
@@ -4669,7 +4669,7 @@
 		)
 		(uuid "82145403-e4da-40e2-8a9b-8b67982fed85")
 	)
-	(text_box "This filter will help prevent buck converter from injecting noise into the automotive battery"
+	(text_box "This filter will help prevent buck converter from injecting noise into the power source"
 		(exclude_from_sim no)
 		(at 200.406 23.7251 0)
 		(size 67.564 5.9929)
@@ -4712,8 +4712,8 @@
 	)
 	(text_box "Use 1A fuse blade(0287001.PXCN) on input cable"
 		(exclude_from_sim no)
-		(at 24.384 37.4284 0)
-		(size 22.606 8.0376)
+		(at 14.732 49.8744 0)
+		(size 25.146 8.2916)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -4770,6 +4770,27 @@
 			(justify left top)
 		)
 		(uuid "b0f224bb-b8b3-4e1d-8ff9-e993f177b63b")
+	)
+	(text_box "Input voltage should be between 7V - 24V "
+		(exclude_from_sim no)
+		(at 14.732 39.7144 0)
+		(size 25.146 8.5456)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 215 249 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c35fd7b1-6a58-404c-9223-57f24211d207")
 	)
 	(text_box "POWER MUX"
 		(exclude_from_sim no)
