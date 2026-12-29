@@ -1801,7 +1801,7 @@
 			(uuid "2fb0e92f-089f-4547-96de-4fe8f3904632")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/4bff2199-8245-4b72-ae2f-b9497a7976b7"
 					(reference "D4")
 					(unit 1)
@@ -2022,7 +2022,7 @@
 			(uuid "f1322ea4-e99d-4147-8a94-285517fbd349")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/4bff2199-8245-4b72-ae2f-b9497a7976b7"
 					(reference "U1")
 					(unit 1)

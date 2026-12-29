@@ -2785,7 +2785,7 @@
 			(uuid "5b78be76-79ef-4ff6-a9ad-ade27e48ee08")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR066")
 					(unit 1)
@@ -2863,7 +2863,7 @@
 			(uuid "da93ea91-833a-4791-ac27-10269444948a")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR064")
 					(unit 1)
@@ -2944,7 +2944,7 @@
 			(uuid "223ce34a-d971-4605-ad75-f6116c76a4fe")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C24")
 					(unit 1)
@@ -3021,7 +3021,7 @@
 			(uuid "e0af5fe2-4a0f-4870-8c6b-626fa8732d9d")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR054")
 					(unit 1)
@@ -3102,7 +3102,7 @@
 			(uuid "8edd89a5-9619-4c79-9c50-20cd1bebd230")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C23")
 					(unit 1)
@@ -3183,7 +3183,7 @@
 			(uuid "d45b08d0-0ccc-46e2-ab89-923ef9bcce2b")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C27")
 					(unit 1)
@@ -3261,7 +3261,7 @@
 			(uuid "15bbefb3-8a69-4719-a977-0b0d894cc965")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR063")
 					(unit 1)
@@ -3340,7 +3340,7 @@
 			(uuid "e4a3d9cf-7373-4cd7-83a6-11c972735a2e")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R15")
 					(unit 1)
@@ -3421,7 +3421,7 @@
 			(uuid "0656eabc-0107-4eb2-a53a-ae3d06697f01")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C20")
 					(unit 1)
@@ -3498,7 +3498,7 @@
 			(uuid "5dc7adaf-0bc0-44a4-87b7-fa2b7270ec08")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR052")
 					(unit 1)
@@ -3580,7 +3580,7 @@
 			(uuid "03043869-3730-4d2b-9eeb-1217b12a91b2")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C25")
 					(unit 1)
@@ -3661,7 +3661,7 @@
 			(uuid "bcb71e04-f6f9-4091-a218-7dca9539da9d")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C26")
 					(unit 1)
@@ -3738,7 +3738,7 @@
 			(uuid "ba72d3b0-c656-4eae-973f-a6c05824dc4e")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR060")
 					(unit 1)
@@ -3816,7 +3816,7 @@
 			(uuid "b0bef6ef-8d4c-4181-a31e-e0f889129ea0")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR067")
 					(unit 1)
@@ -3894,7 +3894,7 @@
 			(uuid "bd36c42a-9c51-4a64-8cce-8fef99e39ef4")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR062")
 					(unit 1)
@@ -3973,7 +3973,7 @@
 			(uuid "8bd5c9ca-bfce-4928-8b87-1369af5290b9")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R13")
 					(unit 1)
@@ -4052,7 +4052,7 @@
 			(uuid "7debc947-c5e2-4cc8-828d-1185bc816b5a")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R14")
 					(unit 1)
@@ -4134,7 +4134,7 @@
 			(uuid "f6b42372-3977-4ef6-b306-10f38815ec92")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C21")
 					(unit 1)
@@ -4212,7 +4212,7 @@
 			(uuid "2b58a1bb-349e-436c-a875-7fa6c8d2e4b0")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR065")
 					(unit 1)
@@ -4291,7 +4291,7 @@
 			(uuid "7bbd5d9d-c9f2-40cf-8703-421304389083")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R10")
 					(unit 1)
@@ -4373,7 +4373,7 @@
 			(uuid "43bdec6e-548f-43dc-a763-6f01ec8fa4db")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "D3")
 					(unit 1)
@@ -4451,7 +4451,7 @@
 			(uuid "7152cf66-2a37-45e3-b90a-3327380cfef9")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR055")
 					(unit 1)
@@ -4529,7 +4529,7 @@
 			(uuid "9793acb2-aecc-4c3d-b959-a643926cdede")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR069")
 					(unit 1)
@@ -4607,7 +4607,7 @@
 			(uuid "0bbf1c13-185f-452c-9911-c255a12795d4")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR057")
 					(unit 1)
@@ -4684,7 +4684,7 @@
 			(uuid "5c8478c9-2258-42f4-a71f-8702cbe4ee8b")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR058")
 					(unit 1)
@@ -4761,7 +4761,7 @@
 			(uuid "b132bbcf-468e-4a4f-b5ae-277fee770c41")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR068")
 					(unit 1)
@@ -4839,7 +4839,7 @@
 			(uuid "678243ee-70f5-466f-bbee-2b647f1545f2")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR059")
 					(unit 1)
@@ -4918,7 +4918,7 @@
 			(uuid "2608c360-0115-41df-af83-79064f4c0c63")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R7")
 					(unit 1)
@@ -4997,7 +4997,7 @@
 			(uuid "a7b880dc-3097-4d06-81ee-845322bd35d5")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R12")
 					(unit 1)
@@ -5218,7 +5218,7 @@
 			(uuid "b3e7ce28-da08-4296-a2d8-8e36f147eda4")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "U6")
 					(unit 1)
@@ -5297,7 +5297,7 @@
 			(uuid "317c21a4-147b-46e6-a84c-62a0555f14db")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R11")
 					(unit 1)
@@ -5379,7 +5379,7 @@
 			(uuid "3392cbf2-6b2b-4af9-b534-a1b0e03a6ec9")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C19")
 					(unit 1)
@@ -5456,7 +5456,7 @@
 			(uuid "7e467186-13da-4f50-ba17-97a18bfa4967")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR061")
 					(unit 1)
@@ -5535,7 +5535,7 @@
 			(uuid "4ee201f5-546e-4ecf-a87d-a8a6184da018")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R8")
 					(unit 1)
@@ -5612,7 +5612,7 @@
 			(uuid "797c8b9a-b57c-4df1-96ae-cd2c22e0ca45")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR051")
 					(unit 1)
@@ -5693,7 +5693,7 @@
 			(uuid "4015c648-82cf-4c40-8ddb-a2e82b0d6074")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C18")
 					(unit 1)
@@ -5774,7 +5774,7 @@
 			(uuid "61b8686f-cf8e-4ec7-8a75-3e53e7fbf689")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C22")
 					(unit 1)
@@ -5852,7 +5852,7 @@
 			(uuid "644e3986-0f9a-4a13-82c0-52d2582bd747")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR056")
 					(unit 1)
@@ -5933,7 +5933,7 @@
 			(uuid "a62de38b-f08c-4523-838c-ba049f339401")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "C17")
 					(unit 1)
@@ -6010,7 +6010,7 @@
 			(uuid "42259bd6-11dd-4d9e-8b45-3ab40c398054")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR053")
 					(unit 1)
@@ -6088,7 +6088,7 @@
 			(uuid "e2892857-bee0-44d2-81d7-114d1985de78")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR049")
 					(unit 1)
@@ -6167,7 +6167,7 @@
 			(uuid "d2ec4791-9319-48ac-a014-f61b6b39523b")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "R9")
 					(unit 1)
@@ -6245,7 +6245,7 @@
 			(uuid "e060007c-8903-4806-b271-df3f5b1b4d6d")
 		)
 		(instances
-			(project "KOL_Current_Sensor_PCB"
+			(project "Precision_Measurement_Module"
 				(path "/ed582d4e-dc19-4c54-a4b8-6b49d19e89c6/3fc1e990-d8b1-43fc-9712-5d3fcec9dd48"
 					(reference "#PWR050")
 					(unit 1)

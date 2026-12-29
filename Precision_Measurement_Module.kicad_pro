@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "KOL_Current_Sensor_PCB.kicad_pro",
+    "filename": "Precision_Measurement_Module.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -656,8 +656,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "KOL_Current_Sensor_PCB.kicad_sch",
-        "name": "KOL_Current_Sensor_PCB",
+        "filename": "Precision_Measurement_Module.kicad_sch",
+        "name": "Precision_Measurement_Module",
         "uuid": "ed582d4e-dc19-4c54-a4b8-6b49d19e89c6"
       }
     ],
@@ -667,15 +667,15 @@
   "sheets": [
     [
       "ed582d4e-dc19-4c54-a4b8-6b49d19e89c6",
-      "KOL_Current_Sensor_PCB"
+      "Precision_Measurement_Module"
     ],
     [
       "3fc1e990-d8b1-43fc-9712-5d3fcec9dd48",
-      "KOL_Current_Sensor_PCB-Sensor"
+      "Analogue_Front_End"
     ],
     [
       "4bff2199-8245-4b72-ae2f-b9497a7976b7",
-      "KOL_Current_Sensor_PCB-Micro"
+      "Microcontroller"
     ]
   ],
   "text_variables": {},
