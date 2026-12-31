@@ -4669,7 +4669,7 @@
 		)
 		(uuid "82145403-e4da-40e2-8a9b-8b67982fed85")
 	)
-	(text_box "This filter will help prevent buck converter from injecting noise into the power source"
+	(text_box "This filter will help the prevent buck converter from injecting noise into the power source"
 		(exclude_from_sim no)
 		(at 200.406 23.7251 0)
 		(size 67.564 5.9929)
@@ -11246,7 +11246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 86.0552 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15937,7 +15937,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 35.2552 102.87 0)
 			(hide yes)
 			(show_name no)
